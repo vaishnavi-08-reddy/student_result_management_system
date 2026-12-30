@@ -35,9 +35,3 @@ For local debugging, set `FLASK_DEBUG=1` in your terminal before starting the ap
 - `static/style.css`: responsive UI and charts
 - `requirements.txt`: Python dependencies
 
-## Resume description
-**Student Result Management Dashboard** | Python, Flask, SQLite, HTML/CSS
-Built a responsive academic dashboard with student CRUD operations, validated marks, automated grade calculations, and database-driven performance analytics. Implemented parameterized SQL queries and CSRF protection.
-
-## Suggested screenshots
-Add screenshots of the dashboard, student form and records table to a `screenshots/` folder after testing with fictional student data.
