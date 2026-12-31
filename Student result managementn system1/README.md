@@ -35,3 +35,14 @@ For local debugging, set `FLASK_DEBUG=1` in your terminal before starting the ap
 - `static/style.css`: responsive UI and charts
 - `requirements.txt`: Python dependencies
 
+🎥 Project Demo
+
+Watch the complete demonstration of EduResults – Student Result Management Dashboard.
+
+Demo Video 1
+
+"▶️ Watch Demo Video 1" 
+
+Demo Video 2
+
+"▶️ Watch Demo Video 2" (PASTE_VIDEO_2_URL_HERE)
