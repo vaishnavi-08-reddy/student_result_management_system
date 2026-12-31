@@ -45,10 +45,6 @@ Demo Video 1
 
 Demo Video 2
 
-Screenshots:
-Dashboard:
-
-
 "▶️ Watch Demo Video 2" https://github.com/vaishnavi-08-reddy/student_result_management_system/blob/main/demo2.mp4
 
 
@@ -57,4 +53,6 @@ Dashboard:
 https://github.com/vaishnavi-08-reddy/student_result_management_system/blob/main/Student%20result%20managementn%20system1/Dahboard%20screenshot.png
 Add Student:
 https://github.com/vaishnavi-08-reddy/student_result_management_system/blob/main/Student%20result%20managementn%20system1/Add%20Student%20screenshot.png
+Student Records View:
+https://github.com/vaishnavi-08-reddy/student_result_management_system/blob/main/Student%20result%20managementn%20system1/Student%20Records%20screenshot.png
 
