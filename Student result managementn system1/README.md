@@ -41,7 +41,7 @@ Watch the complete demonstration of EduResults – Student Result Management Das
 
 Demo Video 1
 
-"▶️ Watch Demo Video 1" 
+"▶️ Watch Demo Video 1" https://github.com/vaishnavi-08-reddy/student_result_management_system/blob/main/demo1.mp4
 
 Demo Video 2
 
