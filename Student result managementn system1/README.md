@@ -45,4 +45,4 @@ Demo Video 1
 
 Demo Video 2
 
-"▶️ Watch Demo Video 2" (PASTE_VIDEO_2_URL_HERE)
+"▶️ Watch Demo Video 2" https://github.com/vaishnavi-08-reddy/student_result_management_system/blob/main/demo2.mp4
