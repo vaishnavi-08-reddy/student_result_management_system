@@ -22,6 +22,8 @@ Python, Flask, Flask-WTF, SQLite, HTML, CSS, Jinja2.
 5. Open http://127.0.0.1:5000/ (do not use Live Server on port 5500).
 
 For local debugging, set `FLASK_DEBUG=1` in your terminal before starting the app. Never enable debug mode on a public server.
+## LIVE DEMO
+Live Website: https://eduresults.onrender.com
 
 ## Data and privacy
 - The SQLite database is **excluded from Git** by `.gitignore`. Do not upload actual student data.
