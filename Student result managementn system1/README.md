@@ -54,5 +54,7 @@ Dashboard:
 
 Screenshots:
 Dashboard:
+https://github.com/vaishnavi-08-reddy/student_result_management_system/blob/main/Student%20result%20managementn%20system1/Dahboard%20screenshot.png
+Add Student:
 
 
