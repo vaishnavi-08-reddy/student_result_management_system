@@ -45,4 +45,14 @@ Demo Video 1
 
 Demo Video 2
 
+Screenshots:
+Dashboard:
+
+
 "▶️ Watch Demo Video 2" https://github.com/vaishnavi-08-reddy/student_result_management_system/blob/main/demo2.mp4
+
+
+Screenshots:
+Dashboard:
+
+
